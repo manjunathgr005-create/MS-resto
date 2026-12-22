@@ -331,19 +331,117 @@
       padding: 18px;
     }
 
+    /* Table scroll wrapper for small screens */
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    /* Tablet and mobile view */
+    @media (max-width: 768px) {
+      section {
+        padding: 40px 16px;
+      }
+
+      .card, .tile {
+        width: 100%;
+        max-width: 420px;
+      }
+
+      .stat {
+        min-width: 130px;
+        flex: 1;
+      }
+    }
+
     /* Mobile view */
     @media (max-width: 600px) {
       h1 {
         font-size: 32px;
       }
 
+      h2 {
+        font-size: 26px;
+      }
+
+      nav {
+        padding: 10px 6px;
+      }
+
       nav a {
         display: inline-block;
-        margin: 5px 8px;
+        margin: 5px 7px;
+        font-size: 14px;
+      }
+
+      .hero {
+        padding: 55px 18px;
+      }
+
+      .hero p {
+        font-size: 16px;
+      }
+
+      .special-banner {
+        font-size: 16px;
+        padding: 16px 12px;
       }
 
       .card {
         width: 100%;
+        padding: 22px 16px;
+      }
+
+      .tile {
+        width: 100%;
+        height: 150px;
+      }
+
+      th, td {
+        padding: 9px 7px;
+        font-size: 14px;
+      }
+
+      .form-box {
+        padding: 20px 16px;
+      }
+
+      .loyalty {
+        padding: 22px 14px;
+      }
+
+      .stamp {
+        width: 46px;
+        height: 46px;
+        font-size: 19px;
+      }
+
+      .stats {
+        gap: 12px;
+      }
+
+      .stat {
+        min-width: 120px;
+        padding: 14px 10px;
+      }
+
+      details {
+        padding: 15px 16px;
+      }
+    }
+
+    /* Small mobile view */
+    @media (max-width: 380px) {
+      h1 {
+        font-size: 27px;
+      }
+
+      nav a {
+        font-size: 13px;
+        margin: 4px 5px;
+      }
+
+      .btn {
+        padding: 11px 20px;
       }
     }
   </style>
@@ -514,6 +612,7 @@
   <section id="prices">
     <h2>Pantry Price List</h2>
     <p class="subtitle">Daily items at honest prices</p>
+    <div class="table-wrap">
     <table>
       <tr>
         <th>Item</th>
@@ -529,6 +628,7 @@
       <tr><td>Veg Puff</td><td>1 piece</td><td>₹25</td></tr>
       <tr><td>Banana</td><td>1 dozen</td><td>₹60</td></tr>
     </table>
+    </div>
   </section>
 
   <!-- Under 100 Student Section -->
