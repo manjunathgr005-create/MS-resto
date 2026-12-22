@@ -323,6 +323,30 @@
 
     .stamp.done { background-color: #ea580c; border-style: solid; }
 
+
+    /* Manual item selection */
+    .choices {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 8px 0 4px;
+    }
+
+    .choice {
+      border: 1px solid #d6c7bd;
+      border-radius: 25px;
+      padding: 9px 14px;
+      cursor: pointer;
+      background-color: #fff7ed;
+      font-weight: bold;
+      color: #7c2d12;
+    }
+
+    .choice input {
+      accent-color: #ea580c;
+      margin-right: 6px;
+    }
+
     /* About and contact boxes */
     .box {
       background-color: white;
@@ -718,14 +742,25 @@
       <label for="pname">Your Name</label>
       <input type="text" id="pname" name="pname" value="Demo Student" placeholder="Enter your name" required>
 
-      <label for="item">Select Item</label>
-      <select id="item" name="item">
-        <option selected>Masala Dosa</option>
-        <option>Veg Sandwich</option>
-        <option>Veg Puff</option>
-        <option>Filter Coffee</option>
-        <option>Snack Combo</option>
-      </select>
+      <label>Select Item Manually</label>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="item" value="Masala Dosa - Rs.80" checked>Masala Dosa ₹80</label>
+        <label class="choice"><input type="radio" name="item" value="Idli Vada - Rs.60">Idli Vada ₹60</label>
+        <label class="choice"><input type="radio" name="item" value="Veg Sandwich - Rs.70">Veg Sandwich ₹70</label>
+        <label class="choice"><input type="radio" name="item" value="Veg Puff - Rs.25">Veg Puff ₹25</label>
+        <label class="choice"><input type="radio" name="item" value="Filter Coffee - Rs.30">Filter Coffee ₹30</label>
+        <label class="choice"><input type="radio" name="item" value="Today Special Combo - Rs.89">Today's Special ₹89</label>
+        <label class="choice"><input type="radio" name="item" value="Xerox - Rs.2 per page">Xerox ₹2/page</label>
+      </div>
+
+      <label>Delivery Type</label>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="delivery" value="Direct delivery to classroom" checked>🏫 Classroom Delivery</label>
+        <label class="choice"><input type="radio" name="delivery" value="Pickup from pantry">🛍️ Pickup</label>
+      </div>
+
+      <label for="classroom">Classroom</label>
+      <input type="text" id="classroom" name="classroom" value="CSE Block, Room 204" placeholder="Example: CSE Block, Room 204">
 
       <label for="qty">Quantity</label>
       <input type="number" id="qty" name="qty" min="1" value="2" required>
