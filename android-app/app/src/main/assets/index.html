@@ -14,6 +14,14 @@
       font-family: Arial, sans-serif;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
+    section, .home {
+      scroll-margin-top: 70px;
+    }
+
     body {
       background-color: #fff8f0;
       color: #333333;
@@ -474,6 +482,7 @@
       at student-friendly prices, inside the MS Engineering College campus.
     </p>
     <a class="button" href="#menu">View Our Menu</a>
+    <a class="button" href="#preorder">Order Online</a>
   </div>
 
 
@@ -705,7 +714,7 @@
   <section id="preorder">
     <h2>Pre-order Snacks</h2>
     <p class="subtitle">Order now, pick up later</p>
-    <form class="form-box" action="#" method="get">
+    <form class="form-box" action="mailto:mspantry@example.com" method="post" enctype="text/plain">
       <label for="pname">Your Name</label>
       <input type="text" id="pname" name="pname" placeholder="Enter your name" required>
 
@@ -725,6 +734,7 @@
       <input type="time" id="time" name="time" required>
 
       <button type="submit">Pre-order Now</button>
+      <p style="text-align:center; margin-top:10px; color:#777;">Tap the button, your email app will open with order details. Just press Send.</p>
     </form>
   </section>
 
@@ -814,7 +824,7 @@
   <section id="book">
     <h2>Book a Table</h2>
     <p class="subtitle">Reserve your table in advance</p>
-    <form class="form-box" action="#" method="get">
+    <form class="form-box" action="mailto:mspantry@example.com" method="post" enctype="text/plain">
       <label for="name">Your Name</label>
       <input type="text" id="name" name="name" placeholder="Enter your name" required>
 
@@ -834,6 +844,7 @@
       </select>
 
       <button type="submit">Book Now</button>
+      <p style="text-align:center; margin-top:10px; color:#777;">Tap the button, your email app will open with booking details. Just press Send.</p>
     </form>
   </section>
 
