@@ -1,4 +1,4 @@
-# MS Resto Website
+# MS Pantry Website
 
 A simple restaurant website built using only **HTML and CSS**.
 This is a college assignment project by **Manjunath GR**,

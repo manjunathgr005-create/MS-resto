@@ -18,3 +18,8 @@
   info stats in About, FAQ section and extra contact details.
 - Same package and signing key, installs as an update over v1.1.
 - Phone test: pending Manju's install test.
+
+## v1.3 (versionCode 4) - 22 Dec 2026
+- Renamed MS Resto to MS Pantry, cafe and snack corner theme.
+- Same package and signing key, installs as an update over v1.2.
+- Phone test: pending Manju's install test.
