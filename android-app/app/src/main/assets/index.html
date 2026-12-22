@@ -189,6 +189,69 @@
       letter-spacing: 2px;
     }
 
+
+    /* Gallery tiles made with CSS gradients */
+    .tile {
+      width: 290px;
+      height: 180px;
+      border-radius: 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 22px;
+      font-weight: bold;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+    }
+
+    .tile .food { font-size: 52px; }
+    .tile:hover { transform: translateY(-5px); }
+    .t1 { background: linear-gradient(135deg, #f59e0b, #ea580c); }
+    .t2 { background: linear-gradient(135deg, #dc2626, #7c2d12); }
+    .t3 { background: linear-gradient(135deg, #16a34a, #14532d); }
+    .t4 { background: linear-gradient(135deg, #7c3aed, #4c1d95); }
+    .t5 { background: linear-gradient(135deg, #92400e, #451a03); }
+    .t6 { background: linear-gradient(135deg, #db2777, #831843); }
+
+    /* Info / stats row */
+    .stats {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 25px;
+    }
+
+    .stat {
+      background-color: #ffedd5;
+      border-radius: 12px;
+      padding: 18px 26px;
+      min-width: 150px;
+    }
+
+    .stat h3 { color: #ea580c; font-size: 28px; }
+    .stat p { color: #7c2d12; font-weight: bold; }
+
+    /* FAQ using details and summary tags */
+    details {
+      background-color: white;
+      max-width: 750px;
+      margin: 0 auto 14px;
+      padding: 18px 22px;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+      text-align: left;
+    }
+
+    summary {
+      font-weight: bold;
+      color: #7c2d12;
+      cursor: pointer;
+    }
+
+    details p { margin-top: 10px; color: #555555; }
+
     /* About and contact boxes */
     .box {
       background-color: white;
@@ -231,7 +294,9 @@
     <a href="#menu">Menu</a>
     <a href="#offers">Offers</a>
     <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
     <a href="#book">Book Table</a>
+    <a href="#faq">FAQ</a>
     <a href="#contact">Contact</a>
   </nav>
 
@@ -419,6 +484,44 @@
     </form>
   </section>
 
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <h2>Our Specialities</h2>
+    <p class="subtitle">A taste of MS Resto</p>
+    <div class="cards">
+      <div class="tile t1"><span class="food">🥞</span>Breakfast</div>
+      <div class="tile t2"><span class="food">🍲</span>Biryani</div>
+      <div class="tile t3"><span class="food">🍜</span>Chinese</div>
+      <div class="tile t4"><span class="food">🥦</span>Snacks</div>
+      <div class="tile t5"><span class="food">☕</span>Coffee &amp; Chai</div>
+      <div class="tile t6"><span class="food">🍮</span>Desserts</div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="why">
+    <h2>Why Choose Us</h2>
+    <p class="subtitle">Made fresh, served with care</p>
+    <div class="cards">
+      <div class="card">
+        <div class="food">🌿</div>
+        <h3>Fresh Ingredients</h3>
+        <p>Vegetables and spices are selected fresh every morning.</p>
+      </div>
+      <div class="card">
+        <div class="food">🧼</div>
+        <h3>Hygienic Kitchen</h3>
+        <p>Clean kitchen, RO water and food prepared with gloves.</p>
+      </div>
+      <div class="card">
+        <div class="food">💰</div>
+        <h3>Student Friendly Prices</h3>
+        <p>Tasty food at prices every student can afford.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- About -->
   <section id="about">
     <h2>About Us</h2>
@@ -429,7 +532,46 @@
         serve fresh, hygienic and tasty food to everyone. We use quality
         ingredients and prepare every dish with care.
       </p>
+
+      <div class="stats">
+        <div class="stat"><h3>12+</h3><p>Dishes</p></div>
+        <div class="stat"><h3>7 Days</h3><p>Open</p></div>
+        <div class="stat"><h3>3</h3><p>Special Offers</p></div>
+        <div class="stat"><h3>100%</h3><p>Fresh Food</p></div>
+      </div>
     </div>
+  </section>
+
+
+  <!-- FAQ -->
+  <section id="faq">
+    <h2>Frequently Asked Questions</h2>
+    <p class="subtitle">Tap a question to see the answer</p>
+
+    <details>
+      <summary>What are your opening hours?</summary>
+      <p>We are open every day from 8:00 AM to 10:00 PM.</p>
+    </details>
+
+    <details>
+      <summary>Do you give student discount?</summary>
+      <p>Yes. Show your college ID card and get 10% off on your bill.</p>
+    </details>
+
+    <details>
+      <summary>How can I book a table?</summary>
+      <p>Use the Book a Table form above, or visit us directly. Booking is free.</p>
+    </details>
+
+    <details>
+      <summary>Do you have pure veg options?</summary>
+      <p>Yes, most of our menu is vegetarian, including dosa, idli, paneer and veg biryani.</p>
+    </details>
+
+    <details>
+      <summary>Where are you located?</summary>
+      <p>We are located in Bengaluru, Karnataka, near the college area.</p>
+    </details>
   </section>
 
   <!-- Contact -->
@@ -440,6 +582,8 @@
       <p><strong>Location:</strong> Bengaluru, Karnataka</p>
       <p><strong>Open:</strong> Every day, 8:00 AM to 10:00 PM</p>
       <p><strong>Email:</strong> msresto@example.com</p>
+      <p><strong>Home Delivery:</strong> Coming soon</p>
+      <p><strong>Payment:</strong> Cash and UPI accepted</p>
     </div>
   </section>
 

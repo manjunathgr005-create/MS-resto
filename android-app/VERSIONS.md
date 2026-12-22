@@ -12,3 +12,9 @@
   Customer Reviews and Book a Table demo form sections.
 - Same package and signing key, installs as an update over v1.0.
 - Phone test: pending Manju's install test.
+
+## v1.2 (versionCode 3) - 22 Dec 2026
+- Added more info/details: Specialities gallery, Why Choose Us,
+  info stats in About, FAQ section and extra contact details.
+- Same package and signing key, installs as an update over v1.1.
+- Phone test: pending Manju's install test.
