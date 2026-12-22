@@ -6,3 +6,9 @@
 - HTML + CSS only: JavaScript disabled, no internet permission, no backend.
 - Package: com.manjunathgr.msresto
 - Phone test: pending Manju's install test.
+
+## v1.1 (versionCode 2) - 22 Dec 2026
+- Added more: 6 new menu items (12 total), Special Offers,
+  Customer Reviews and Book a Table demo form sections.
+- Same package and signing key, installs as an update over v1.0.
+- Phone test: pending Manju's install test.
