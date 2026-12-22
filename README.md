@@ -23,3 +23,10 @@ M.S. Engineering College, Bengaluru.
 ## How to Run
 
 Open `index.html` in any web browser.
+
+## Android App (APK)
+
+The `android-app` folder contains a simple Android app that shows
+this website inside a WebView, built the same way as MJ Assistant.
+GitHub Actions builds the APK on every push, or build locally with
+`android-app/tools/manual-build.sh`.

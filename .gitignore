@@ -1,0 +1,5 @@
+*.keystore
+android-app/build/
+android-app/ms-resto.apk
+android-app/ms-resto.apk.idsig
+viva-notes.txt
