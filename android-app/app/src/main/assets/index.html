@@ -740,11 +740,11 @@
     <p class="subtitle">Order now, pick up later</p>
     <form class="form-box" action="mailto:mspantry@example.com" method="post" enctype="text/plain">
       <label for="pname">Your Name</label>
-      <input type="text" id="pname" name="pname" value="Demo Student" placeholder="Enter your name" required>
+      <input type="text" id="pname" name="pname" placeholder="Enter your name" required>
 
       <label>Select Item Manually</label>
       <div class="choices">
-        <label class="choice"><input type="radio" name="item" value="Masala Dosa - Rs.80" checked>Masala Dosa ₹80</label>
+        <label class="choice"><input type="radio" name="item" value="Masala Dosa - Rs.80" required>Masala Dosa ₹80</label>
         <label class="choice"><input type="radio" name="item" value="Idli Vada - Rs.60">Idli Vada ₹60</label>
         <label class="choice"><input type="radio" name="item" value="Veg Sandwich - Rs.70">Veg Sandwich ₹70</label>
         <label class="choice"><input type="radio" name="item" value="Veg Puff - Rs.25">Veg Puff ₹25</label>
@@ -755,18 +755,18 @@
 
       <label>Delivery Type</label>
       <div class="choices">
-        <label class="choice"><input type="radio" name="delivery" value="Direct delivery to classroom" checked>🏫 Classroom Delivery</label>
+        <label class="choice"><input type="radio" name="delivery" value="Direct delivery to classroom" required>🏫 Classroom Delivery</label>
         <label class="choice"><input type="radio" name="delivery" value="Pickup from pantry">🛍️ Pickup</label>
       </div>
 
       <label for="classroom">Classroom</label>
-      <input type="text" id="classroom" name="classroom" value="CSE Block, Room 204" placeholder="Example: CSE Block, Room 204">
+      <input type="text" id="classroom" name="classroom" placeholder="Example: CSE Block, Room 204">
 
       <label for="qty">Quantity</label>
-      <input type="number" id="qty" name="qty" min="1" value="2" required>
+      <input type="number" id="qty" name="qty" min="1" placeholder="Example: 2" required>
 
       <label for="time">Pickup Time</label>
-      <input type="time" id="time" name="time" value="13:00" required>
+      <input type="time" id="time" name="time" required>
 
       <button type="submit">Pre-order Now</button>
       <p style="text-align:center; margin-top:10px; color:#777;">Tap the button, your email app will open with order details. Just press Send.</p>
@@ -861,18 +861,19 @@
     <p class="subtitle">Reserve your table in advance</p>
     <form class="form-box" action="mailto:mspantry@example.com" method="post" enctype="text/plain">
       <label for="name">Your Name</label>
-      <input type="text" id="name" name="name" value="Demo Student" placeholder="Enter your name" required>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required>
 
       <label for="phone">Phone Number</label>
-      <input type="tel" id="phone" name="phone" value="9876543210" placeholder="Enter phone number" required>
+      <input type="tel" id="phone" name="phone" placeholder="Enter phone number" required>
 
       <label for="date">Date</label>
-      <input type="date" id="date" name="date" value="2026-12-23" required>
+      <input type="date" id="date" name="date" required>
 
       <label for="guests">Number of Guests</label>
-      <select id="guests" name="guests">
+      <select id="guests" name="guests" required>
+        <option value="" selected>Select guests</option>
         <option>1 Person</option>
-        <option selected>2 People</option>
+        <option>2 People</option>
         <option>4 People</option>
         <option>6 People</option>
         <option>More than 6</option>
