@@ -252,6 +252,69 @@
 
     details p { margin-top: 10px; color: #555555; }
 
+
+    /* Today's special banner */
+    .special-banner {
+      background: linear-gradient(135deg, #ea580c, #7c2d12);
+      color: white;
+      text-align: center;
+      padding: 22px;
+      font-size: 20px;
+    }
+
+    .special-banner strong { color: #fde68a; }
+
+    /* Price list table */
+    table {
+      width: 100%;
+      max-width: 800px;
+      margin: auto;
+      border-collapse: collapse;
+      background-color: white;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    th, td {
+      padding: 13px;
+      border: 1px solid #ead9cc;
+      text-align: left;
+    }
+
+    th { background-color: #7c2d12; color: white; }
+    tr:nth-child(even) { background-color: #fff7ed; }
+    tr:hover { background-color: #ffedd5; }
+
+    /* Loyalty stamp card */
+    .loyalty {
+      background-color: #7c2d12;
+      color: white;
+      max-width: 560px;
+      margin: auto;
+      padding: 30px;
+      border-radius: 18px;
+    }
+
+    .stamps {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin: 20px 0;
+    }
+
+    .stamp {
+      width: 58px;
+      height: 58px;
+      border: 2px dashed #fde68a;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+    }
+
+    .stamp.done { background-color: #ea580c; border-style: solid; }
+
     /* About and contact boxes */
     .box {
       background-color: white;
@@ -292,6 +355,8 @@
   <nav>
     <a href="#home">Home</a>
     <a href="#menu">Menu</a>
+    <a href="#shelves">Shelves</a>
+    <a href="#prices">Price List</a>
     <a href="#offers">Offers</a>
     <a href="#about">About</a>
     <a href="#gallery">Gallery</a>
@@ -310,6 +375,12 @@
       at affordable prices in Bengaluru.
     </p>
     <a class="button" href="#menu">View Our Menu</a>
+  </div>
+
+
+  <!-- Today's Special -->
+  <div class="special-banner">
+    ⭐ Today's Special: <strong>Idli Vada + Filter Coffee — only ₹89</strong> ⭐
   </div>
 
   <!-- Menu -->
@@ -404,6 +475,157 @@
     </div>
   </section>
 
+
+
+  <!-- Pantry Shelves -->
+  <section id="shelves">
+    <h2>Pantry Shelves</h2>
+    <p class="subtitle">Everything you need, in one place</p>
+    <div class="cards">
+      <div class="card">
+        <div class="food">🍪</div>
+        <h3>Snacks Shelf</h3>
+        <p>Biscuits, chips, mixture, roasted peanuts and energy bars.</p>
+        <span class="price">From ₹10</span>
+      </div>
+      <div class="card">
+        <div class="food">🥐</div>
+        <h3>Bakery Shelf</h3>
+        <p>Fresh buns, bread, puffs, cakes and cookies every morning.</p>
+        <span class="price">From ₹20</span>
+      </div>
+      <div class="card">
+        <div class="food">🧃</div>
+        <h3>Beverages Shelf</h3>
+        <p>Juice, cold drinks, milkshakes, tea and filter coffee.</p>
+        <span class="price">From ₹20</span>
+      </div>
+      <div class="card">
+        <div class="food">🛒</div>
+        <h3>Daily Essentials</h3>
+        <p>Milk, curd, eggs, bread and other daily home needs.</p>
+        <span class="price">From ₹15</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Price List Table -->
+  <section id="prices">
+    <h2>Pantry Price List</h2>
+    <p class="subtitle">Daily items at honest prices</p>
+    <table>
+      <tr>
+        <th>Item</th>
+        <th>Quantity</th>
+        <th>Price</th>
+      </tr>
+      <tr><td>Milk</td><td>500 ml</td><td>₹27</td></tr>
+      <tr><td>Curd</td><td>400 g</td><td>₹35</td></tr>
+      <tr><td>Bread</td><td>400 g</td><td>₹30</td></tr>
+      <tr><td>Eggs</td><td>6 pieces</td><td>₹42</td></tr>
+      <tr><td>Biscuits</td><td>1 pack</td><td>₹10</td></tr>
+      <tr><td>Filter Coffee</td><td>1 cup</td><td>₹30</td></tr>
+      <tr><td>Veg Puff</td><td>1 piece</td><td>₹25</td></tr>
+      <tr><td>Banana</td><td>1 dozen</td><td>₹60</td></tr>
+    </table>
+  </section>
+
+  <!-- Under 100 Student Section -->
+  <section id="budget">
+    <h2>Under ₹100 for Students</h2>
+    <p class="subtitle">Full stomach, small budget</p>
+    <div class="cards">
+      <div class="card">
+        <div class="food">🍽️</div>
+        <h3>Breakfast Combo</h3>
+        <p>Idli Vada + Filter Coffee</p>
+        <span class="price">₹89</span>
+      </div>
+      <div class="card">
+        <div class="food">🥪</div>
+        <h3>Snack Combo</h3>
+        <p>Veg Sandwich + Masala Chai</p>
+        <span class="price">₹79</span>
+      </div>
+      <div class="card">
+        <div class="food">🍜</div>
+        <h3>Evening Combo</h3>
+        <p>Maggi + Cold Drink</p>
+        <span class="price">₹99</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Snack Combos -->
+  <section id="combos">
+    <h2>Snack Combos</h2>
+    <p class="subtitle">Best pairs, best prices</p>
+    <div class="cards">
+      <div class="card">
+        <div class="food">☕</div>
+        <h3>Chai + Bun</h3>
+        <p>Hot masala chai with soft butter bun.</p>
+        <span class="price">₹50</span>
+      </div>
+      <div class="card">
+        <div class="food">🧋</div>
+        <h3>Coffee + Sandwich</h3>
+        <p>Cold coffee with grilled veg sandwich.</p>
+        <span class="price">₹149</span>
+      </div>
+      <div class="card">
+        <div class="food">🥟</div>
+        <h3>Puff + Juice</h3>
+        <p>Crispy veg puff with fresh fruit juice.</p>
+        <span class="price">₹69</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Loyalty Card -->
+  <section id="loyalty">
+    <h2>MS Pantry Loyalty Card</h2>
+    <p class="subtitle">Buy 5 coffees, get 1 free</p>
+    <div class="loyalty">
+      <h3>☕ Coffee Lover Card</h3>
+      <div class="stamps">
+        <span class="stamp done">☕</span>
+        <span class="stamp done">☕</span>
+        <span class="stamp done">☕</span>
+        <span class="stamp">4</span>
+        <span class="stamp">5</span>
+        <span class="stamp">🎁</span>
+      </div>
+      <p>Collect 5 stamps and your 6th coffee is FREE!</p>
+    </div>
+  </section>
+
+  <!-- Pre-order Form (demo form, no backend) -->
+  <section id="preorder">
+    <h2>Pre-order Snacks</h2>
+    <p class="subtitle">Order now, pick up later</p>
+    <form class="form-box" action="#" method="get">
+      <label for="pname">Your Name</label>
+      <input type="text" id="pname" name="pname" placeholder="Enter your name" required>
+
+      <label for="item">Select Item</label>
+      <select id="item" name="item">
+        <option>Masala Dosa</option>
+        <option>Veg Sandwich</option>
+        <option>Veg Puff</option>
+        <option>Filter Coffee</option>
+        <option>Snack Combo</option>
+      </select>
+
+      <label for="qty">Quantity</label>
+      <input type="number" id="qty" name="qty" min="1" value="1" required>
+
+      <label for="time">Pickup Time</label>
+      <input type="time" id="time" name="time" required>
+
+      <button type="submit">Pre-order Now</button>
+    </form>
+  </section>
 
   <!-- Special Offers -->
   <section id="offers">
