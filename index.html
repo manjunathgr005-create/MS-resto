@@ -3,554 +3,816 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MS Pantry | MS Engineering College College Pantry</title>
-  <meta name="description" content="MS Pantry is the college pantry of MS Engineering College. Fresh breakfast, snacks, coffee, xerox, online order and direct delivery to classroom.">
-  <meta name="theme-color" content="#7c2d12">
-
-  <!-- External CSS file -->
+  <title>MS PANTRY | M. S. Engineering College Campus Canteen</title>
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open Today · 8:00 AM – 5:30 PM
+          </p>
+          <h1>Skip the break-time queue. Pick up fresh food on time.</h1>
+          <p class="hero-lead">
+            Hot South Indian breakfast, crispy campus snacks, filter coffee, lunch specials, and Xerox &amp; print jobs—available for express counter pickup or on-campus delivery to classrooms, labs, and staff rooms.
+          </p>
+          <div class="hero-actions">
+            <a href="#preorder" class="btn btn-primary">Pre-Order Now</a>
+            <a href="#menu" class="btn btn-secondary">View Menu</a>
+          </div>
+        </div>
 
-  <!-- Navigation links go to different sections of this page -->
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#menu">Menu</a>
-    <a href="#shelves">Shelves</a>
-    <a href="#prices">Price List</a>
-    <a href="#services">Services</a>
-    <a href="#offers">Offers</a>
-    <a href="#about">About</a>
-    <a href="#gallery">Gallery</a>
-    <a href="#book">Book Table</a>
-    <a href="#faq">FAQ</a>
-    <a href="#contact">Contact</a>
-  </nav>
+        <aside class="rush-card" aria-label="Break Rush Guide">
+          <div class="rush-card-header">
+            <h2 class="icon-heading">
+              <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+              Break Rush Guide
+            </h2>
+            <span class="rush-badge">Live Campus Pattern</span>
+          </div>
+          <ul class="rush-list">
+            <li>
+              <div class="rush-slot">
+                <strong>Morning Breakfast</strong>
+                <span>8:00 AM – 10:30 AM</span>
+              </div>
+              <span class="rush-level rush-moderate">Moderate</span>
+            </li>
+            <li>
+              <div class="rush-slot">
+                <strong>Short Break</strong>
+                <span>11:00 AM – 11:15 AM</span>
+              </div>
+              <span class="rush-level rush-high">Peak Rush</span>
+            </li>
+            <li>
+              <div class="rush-slot">
+                <strong>Lunch Hours</strong>
+                <span>12:45 PM – 2:15 PM</span>
+              </div>
+              <span class="rush-level rush-high">Busy</span>
+            </li>
+            <li>
+              <div class="rush-slot">
+                <strong>Evening Snacks</strong>
+                <span>3:30 PM – 5:30 PM</span>
+              </div>
+              <span class="rush-level rush-low">Easy Pickup</span>
+            </li>
+          </ul>
+          <p class="rush-note">
+            Tip: Pre-order 15 minutes before the 11:00 AM short break for counter pickup, classroom/lab door delivery, or faculty staff-room drop-off.
+          </p>
+        </aside>
+      </div>
+    </section>
 
-  <main>
+    <!-- Campus Menu with Pure CSS Filtering -->
+    <section id="menu" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Freshly Prepared</p>
+            <h2 class="icon-heading">
+              <svg class="ui-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path>
+                <path d="M7 2v20"></path>
+                <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path>
+              </svg>
+              Campus Menu
+            </h2>
+          </div>
+          <p class="section-desc">Filter by category to browse breakfast, snacks, and hot beverages.</p>
+        </div>
 
-  <!-- Home -->
-  <div class="home" id="home">
-    <div class="emoji">🍽️</div>
-    <h1>MS Pantry</h1>
-    <p>
-      Welcome to MS Pantry, the college pantry of MS Engineering College.
-      Fresh breakfast, tasty snacks, coffee, xerox and daily essentials
-      at student-friendly prices, inside the MS Engineering College campus.
-    </p>
-    <a class="button" href="#menu">View Our Menu</a>
-    <a class="button" href="#preorder">Order Online</a>
-  </div>
+        <div class="menu-filter-wrap">
+          <input type="radio" name="menu-category" id="filter-all" class="filter-radio" checked>
+          <input type="radio" name="menu-category" id="filter-breakfast" class="filter-radio">
+          <input type="radio" name="menu-category" id="filter-snacks" class="filter-radio">
+          <input type="radio" name="menu-category" id="filter-beverages" class="filter-radio">
 
+          <div class="filter-tabs" role="tablist" aria-label="Menu Categories">
+            <label for="filter-all" class="filter-tab">
+              <svg class="ui-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path>
+                <path d="M7 2v20"></path>
+                <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path>
+              </svg>
+              All Items
+            </label>
+            <label for="filter-breakfast" class="filter-tab">Breakfast</label>
+            <label for="filter-snacks" class="filter-tab">Snacks</label>
+            <label for="filter-beverages" class="filter-tab">
+              <svg class="ui-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M10 2v2"></path>
+                <path d="M14 2v2"></path>
+                <path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"></path>
+                <path d="M6 2v2"></path>
+              </svg>
+              Beverages
+            </label>
+          </div>
 
-  <!-- Today's Special -->
-  <div class="special-banner">
-    ⭐ Today's Special: <strong>Idli Vada + Filter Coffee — only ₹89</strong> ⭐
-  </div>
+          <div class="menu-grid">
+            <article class="menu-card cat-breakfast">
+              <div class="card-top">
+                <span class="veg-tag"><span class="veg-dot" aria-hidden="true"></span>VEG</span>
+                <span class="status-badge status-available">Available</span>
+              </div>
+              <h3>Masala Dosa</h3>
+              <p class="item-desc">Crisp golden dosa stuffed with spiced potato palya, served with coconut chutney and sambar.</p>
+              <div class="card-meta">
+                <span class="price">₹50</span>
+                <span class="prep-time">~8m</span>
+                <label for="item-masala-dosa" class="cart-btn cart-btn-sm"></label>
+              </div>
+            </article>
 
-  <!-- Menu -->
-  <section id="menu">
-    <h2>Our Menu</h2>
-    <p class="subtitle">Popular dishes loved by our customers</p>
+            <article class="menu-card cat-breakfast">
+              <div class="card-top">
+                <span class="veg-tag"><span class="veg-dot" aria-hidden="true"></span>VEG</span>
+                <span class="status-badge status-available">Available</span>
+              </div>
+              <h3>Idli Vada</h3>
+              <p class="item-desc">Two steamed fluffy idlis paired with one crispy medu vada, hot sambar, and fresh chutney.</p>
+              <div class="card-meta">
+                <span class="price">₹45</span>
+                <span class="prep-time">~5m</span>
+                <label for="item-idli-vada" class="cart-btn cart-btn-sm"></label>
+              </div>
+            </article>
 
-    <div class="cards">
-      <div class="card">
-        <div class="food">🥞</div>
-        <h3>Masala Dosa</h3>
-        <p>Crispy dosa with spicy potato filling, sambar and coconut chutney.</p>
-        <span class="price">₹80</span>
+            <article class="menu-card cat-snacks">
+              <div class="card-top">
+                <span class="veg-tag"><span class="veg-dot" aria-hidden="true"></span>VEG</span>
+                <span class="status-badge status-available">Available</span>
+              </div>
+              <h3>Veg Puff</h3>
+              <p class="item-desc">Flaky oven-baked puff pastry filled with mildly spiced mixed vegetables and herbs.</p>
+              <div class="card-meta">
+                <span class="price">₹25</span>
+                <span class="prep-time">~3m</span>
+                <label for="item-veg-puff" class="cart-btn cart-btn-sm"></label>
+              </div>
+            </article>
+
+            <article class="menu-card cat-snacks">
+              <div class="card-top">
+                <span class="veg-tag"><span class="veg-dot" aria-hidden="true"></span>VEG</span>
+                <span class="status-badge status-fast">Fast Moving</span>
+              </div>
+              <h3>Samosa Chaat</h3>
+              <p class="item-desc">Crushed crispy samosas topped with spiced ragda, tamarind-mint chutneys, onions, and sev.</p>
+              <div class="card-meta">
+                <span class="price">₹40</span>
+                <span class="prep-time">~6m</span>
+                <label for="item-samosa-chaat" class="cart-btn cart-btn-sm"></label>
+              </div>
+            </article>
+
+            <article class="menu-card cat-snacks">
+              <div class="card-top">
+                <span class="veg-tag"><span class="veg-dot" aria-hidden="true"></span>VEG</span>
+                <span class="status-badge status-available">Available</span>
+              </div>
+              <h3>Veg Grilled Sandwich</h3>
+              <p class="item-desc">Toasted three-layer sandwich with cucumber, tomato, capsicum, green chutney, and cheese.</p>
+              <div class="card-meta">
+                <span class="price">₹55</span>
+                <span class="prep-time">~7m</span>
+                <label for="item-veg-grilled-sandwich" class="cart-btn cart-btn-sm"></label>
+              </div>
+            </article>
+
+            <article class="menu-card cat-beverages">
+              <div class="card-top">
+                <span class="veg-tag"><span class="veg-dot" aria-hidden="true"></span>VEG</span>
+                <span class="status-badge status-available">Available</span>
+              </div>
+              <h3>Filter Coffee</h3>
+              <p class="item-desc">Traditional Bengaluru degree coffee brewed fresh with frothy hot milk in a steel tumbler.</p>
+              <div class="card-meta">
+                <span class="price">₹20</span>
+                <span class="prep-time">~3m</span>
+                <label for="item-filter-coffee" class="cart-btn cart-btn-sm"></label>
+              </div>
+            </article>
+
+            <article class="menu-card cat-beverages">
+              <div class="card-top">
+                <span class="veg-tag"><span class="veg-dot" aria-hidden="true"></span>VEG</span>
+                <span class="status-badge status-available">Available</span>
+              </div>
+              <h3>Ginger Tea</h3>
+              <p class="item-desc">Aromatic Assam tea simmered with crushed fresh ginger and cardamom.</p>
+              <div class="card-meta">
+                <span class="price">₹18</span>
+                <span class="prep-time">~4m</span>
+                <label for="item-ginger-tea" class="cart-btn cart-btn-sm"></label>
+              </div>
+            </article>
+
+            <article class="menu-card cat-beverages">
+              <div class="card-top">
+                <span class="veg-tag"><span class="veg-dot" aria-hidden="true"></span>VEG</span>
+                <span class="status-badge status-limited">Limited Batch</span>
+              </div>
+              <h3>Badam Milk</h3>
+              <p class="item-desc">Warm saffron-infused almond milk lightly sweetened and garnished with crushed nuts.</p>
+              <div class="card-meta">
+                <span class="price">₹30</span>
+                <span class="prep-time">~3m</span>
+                <label for="item-badam-milk" class="cart-btn cart-btn-sm"></label>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Today's Lunch Specials Table -->
+    <section id="specials" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">12:30 PM – 2:30 PM</p>
+            <h2>Today's Lunch Specials</h2>
+          </div>
+        </div>
+
+        <div class="table-card">
+          <div class="table-responsive">
+            <table class="specials-table compact-table">
+              <thead>
+                <tr>
+                  <th scope="col">Dish</th>
+                  <th scope="col">Tag</th>
+                  <th scope="col">Rate</th>
+                  <th scope="col">Order</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="dish-name">Bisi Bele Bath</td>
+                  <td><span class="table-tag">Boondi &amp; Raita</span></td>
+                  <td class="price-cell">₹65</td>
+                  <td><label for="item-bisi-bele-bath" class="cart-btn cart-btn-sm"></label></td>
+                </tr>
+                <tr>
+                  <td class="dish-name">South Indian Meals</td>
+                  <td><span class="table-tag">Full Thali</span></td>
+                  <td class="price-cell">₹85</td>
+                  <td><label for="item-south-indian-meals" class="cart-btn cart-btn-sm"></label></td>
+                </tr>
+                <tr>
+                  <td class="dish-name">Paneer Fried Rice</td>
+                  <td><span class="table-tag">Wok Tossed</span></td>
+                  <td class="price-cell">₹90</td>
+                  <td><label for="item-paneer-fried-rice" class="cart-btn cart-btn-sm"></label></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Xerox & Print Desk -->
+    <section id="xerox" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Main Block · Xerox Desk</p>
+            <h2 class="icon-heading">
+              <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                <path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path>
+                <rect x="6" y="14" width="12" height="8" rx="1"></rect>
+              </svg>
+              Xerox &amp; Print Desk
+            </h2>
+          </div>
+        </div>
+
+        <details class="order-drawer xerox-drawer" open>
+          <summary class="order-drawer-summary">Faculty Subject Handouts &amp; Walk-In Print</summary>
+          <div class="table-card">
+            <div class="table-responsive">
+              <table class="specials-table compact-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Handout / Service</th>
+                    <th scope="col">Status</th>
+                    <th scope="col">Rate</th>
+                    <th scope="col">Order</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="dish-name">BESC104E Notes</td>
+                    <td><span class="on-file-badge">ON FILE</span></td>
+                    <td class="price-cell">24 pgs · ₹36</td>
+                    <td><label for="xerox-besc104e" class="cart-btn cart-btn-sm"></label></td>
+                  </tr>
+                  <tr>
+                    <td class="dish-name">Engineering Math Sheet</td>
+                    <td><span class="on-file-badge">ON FILE</span></td>
+                    <td class="price-cell">12 pgs · ₹18</td>
+                    <td><label for="xerox-math-sheet" class="cart-btn cart-btn-sm"></label></td>
+                  </tr>
+                  <tr>
+                    <td class="dish-name">Lab Record Manual</td>
+                    <td><span class="on-file-badge">ON FILE</span></td>
+                    <td class="price-cell">40 pgs · ₹80</td>
+                    <td><label for="xerox-lab-manual" class="cart-btn cart-btn-sm"></label></td>
+                  </tr>
+                  <tr>
+                    <td class="dish-name">Previous Year QP</td>
+                    <td><span class="on-file-badge">ON FILE</span></td>
+                    <td class="price-cell">16 pgs · ₹24</td>
+                    <td><label for="xerox-prev-qp" class="cart-btn cart-btn-sm"></label></td>
+                  </tr>
+                  <tr>
+                    <td class="dish-name">Custom Print / Spiral Binding</td>
+                    <td><span class="walkin-badge">Walk-In</span></td>
+                    <td class="price-cell">₹2/pg+</td>
+                    <td><label for="xerox-custom-walkin" class="cart-btn cart-btn-sm"></label></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Break-Time Pre-Order Form -->
+    <section id="preorder" class="section section-alt">
+      <div class="container preorder-grid">
+        <div class="preorder-info">
+          <p class="eyebrow">Counter-Ready Pickup</p>
+          <h2 class="icon-heading">
+            <svg class="ui-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"></path>
+              <path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"></path>
+              <path d="M12 17.5v-11"></path>
+            </svg>
+            Break-Time Pre-Order
+          </h2>
+          <p class="section-desc">
+            Reserve your meal or print job before the bell rings. Present your USN or Faculty ID at Canteen Desk (Food) / Xerox Desk (Print &amp; Binding) during your selected break slot.
+          </p>
+          <ul class="preorder-steps">
+            <li>
+              <svg class="ui-icon step-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="m9 12 2 2 4-4"></path>
+              </svg>
+              <span><strong>1. Select your items</strong> from the campus menu or lunch specials.</span>
+            </li>
+            <li>
+              <svg class="ui-icon step-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="m9 12 2 2 4-4"></path>
+              </svg>
+              <span><strong>2. Select your break slot</strong> so the kitchen times your order right.</span>
+            </li>
+            <li>
+              <svg class="ui-icon step-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="m9 12 2 2 4-4"></path>
+              </svg>
+              <span><strong>3. Pay at pickup</strong> via UPI or cash at the express counter.</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="preorder-form" action="token.html" method="get">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="student-name">Name</label>
+              <input type="text" id="student-name" name="student-name" autocomplete="name" placeholder="e.g. Ananya Rao" required>
+            </div>
+            <div class="form-group">
+              <label for="usn">USN / Faculty ID</label>
+              <input type="text" id="usn" name="usn" placeholder="e.g. 1ME23CS014 or FAC-108" required>
+            </div>
+          </div>
+
+          <fieldset class="delivery-mode-fieldset">
+            <legend class="order-items-legend">Delivery / Pickup Option</legend>
+            <div class="delivery-mode-grid">
+              <label class="delivery-mode-card" for="mode-pickup">
+                <input type="radio" id="mode-pickup" name="delivery-mode" value="counter-pickup" checked>
+                <span class="delivery-mode-text">
+                  <strong>Direct Pickup (Canteen / Xerox Desk)</strong>
+                  <span>Canteen Desk (Food) / Xerox Desk (Print &amp; Binding)</span>
+                </span>
+              </label>
+
+              <label class="delivery-mode-card" for="mode-classroom">
+                <input type="radio" id="mode-classroom" name="delivery-mode" value="classroom-delivery">
+                <span class="delivery-mode-text">
+                  <strong>Classroom / Lab Delivery (Students)</strong>
+                  <span>Break-slot drop at room/lab door</span>
+                </span>
+              </label>
+
+              <label class="delivery-mode-card" for="mode-staff">
+                <input type="radio" id="mode-staff" name="delivery-mode" value="staff-delivery">
+                <span class="delivery-mode-text">
+                  <strong>Staff Room Delivery (Faculty)</strong>
+                  <span>Priority desk drop-off</span>
+                </span>
+              </label>
+            </div>
+
+            <p class="delivery-helper-note delivery-note-classroom" role="status">
+              Deliveries meet at classroom/lab door during break.
+            </p>
+            <p class="delivery-helper-note delivery-note-staff" role="status">
+              Faculty priority drop-off at staff room desk.
+            </p>
+          </fieldset>
+
+          <fieldset class="destination-fieldset">
+            <legend class="order-items-legend">Role &amp; Campus Destination</legend>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="user-role">Role</label>
+                <select id="user-role" name="user-role" required>
+                  <option value="student" selected>Student</option>
+                  <option value="faculty">Faculty / Teacher</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="campus-block">Block / Wing</label>
+                <select id="campus-block" name="campus-block">
+                  <option value="main-block">Main Block</option>
+                  <option value="lab-block">Lab Block</option>
+                  <option value="seminar-wing">Seminar Wing</option>
+                  <option value="admin-staff-wing">Admin &amp; Staff Wing</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="room-number">Room / Lab / Staff Room No.</label>
+              <input type="text" id="room-number" name="room-number" placeholder="e.g. Room 204 / CS Lab 2 / CSE Staff Room">
+              <span class="field-hint">Break slots for students; period or interval drop-offs for faculty staff rooms.</span>
+            </div>
+          </fieldset>
+
+          <p class="empty-cart-hint" role="status">
+            No items selected yet — click <strong>+ Add to Cart</strong> on the menu or specials above, or check items below.
+          </p>
+
+          <details class="order-drawer">
+            <summary class="order-drawer-summary">2. Food Checklist (Tap to select items)</summary>
+            <fieldset class="order-items-fieldset">
+              <legend class="order-items-legend">Order Items (Select one or more)</legend>
+
+            <div class="order-category-group">
+              <p class="order-category-title">Breakfast</p>
+              <div class="order-items-list">
+                <div class="order-item-row">
+                  <label class="order-item-check" for="item-masala-dosa">
+                    <input type="checkbox" id="item-masala-dosa" name="items[]" value="masala-dosa">
+                    <span class="veg-dot" aria-hidden="true"></span>
+                    <span class="order-item-name">Masala Dosa</span>
+                    <span class="order-item-price">₹50</span>
+                  </label>
+                  <label class="order-qty-wrap" for="qty-masala-dosa">
+                    <span class="qty-label">Qty</span>
+                    <input type="number" id="qty-masala-dosa" name="qty[masala-dosa]" min="1" max="10" value="1" class="order-qty-input" aria-label="Masala Dosa quantity">
+                  </label>
+                </div>
+
+                <div class="order-item-row">
+                  <label class="order-item-check" for="item-idli-vada">
+                    <input type="checkbox" id="item-idli-vada" name="items[]" value="idli-vada">
+                    <span class="veg-dot" aria-hidden="true"></span>
+                    <span class="order-item-name">Idli Vada</span>
+                    <span class="order-item-price">₹45</span>
+                  </label>
+                  <label class="order-qty-wrap" for="qty-idli-vada">
+                    <span class="qty-label">Qty</span>
+                    <input type="number" id="qty-idli-vada" name="qty[idli-vada]" min="1" max="10" value="1" class="order-qty-input" aria-label="Idli Vada quantity">
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <div class="order-category-group">
+              <p class="order-category-title">Snacks</p>
+              <div class="order-items-list">
+                <div class="order-item-row">
+                  <label class="order-item-check" for="item-veg-puff">
+                    <input type="checkbox" id="item-veg-puff" name="items[]" value="veg-puff">
+                    <span class="veg-dot" aria-hidden="true"></span>
+                    <span class="order-item-name">Veg Puff</span>
+                    <span class="order-item-price">₹25</span>
+                  </label>
+                  <label class="order-qty-wrap" for="qty-veg-puff">
+                    <span class="qty-label">Qty</span>
+                    <input type="number" id="qty-veg-puff" name="qty[veg-puff]" min="1" max="10" value="1" class="order-qty-input" aria-label="Veg Puff quantity">
+                  </label>
+                </div>
+
+                <div class="order-item-row">
+                  <label class="order-item-check" for="item-samosa-chaat">
+                    <input type="checkbox" id="item-samosa-chaat" name="items[]" value="samosa-chaat">
+                    <span class="veg-dot" aria-hidden="true"></span>
+                    <span class="order-item-name">Samosa Chaat</span>
+                    <span class="order-item-price">₹40</span>
+                  </label>
+                  <label class="order-qty-wrap" for="qty-samosa-chaat">
+                    <span class="qty-label">Qty</span>
+                    <input type="number" id="qty-samosa-chaat" name="qty[samosa-chaat]" min="1" max="10" value="1" class="order-qty-input" aria-label="Samosa Chaat quantity">
+                  </label>
+                </div>
+
+                <div class="order-item-row">
+                  <label class="order-item-check" for="item-veg-grilled-sandwich">
+                    <input type="checkbox" id="item-veg-grilled-sandwich" name="items[]" value="veg-grilled-sandwich">
+                    <span class="veg-dot" aria-hidden="true"></span>
+                    <span class="order-item-name">Veg Grilled Sandwich</span>
+                    <span class="order-item-price">₹55</span>
+                  </label>
+                  <label class="order-qty-wrap" for="qty-veg-grilled-sandwich">
+                    <span class="qty-label">Qty</span>
+                    <input type="number" id="qty-veg-grilled-sandwich" name="qty[veg-grilled-sandwich]" min="1" max="10" value="1" class="order-qty-input" aria-label="Veg Grilled Sandwich quantity">
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <div class="order-category-group">
+              <p class="order-category-title">Beverages</p>
+              <div class="order-items-list">
+                <div class="order-item-row">
+                  <label class="order-item-check" for="item-filter-coffee">
+                    <input type="checkbox" id="item-filter-coffee" name="items[]" value="filter-coffee">
+                    <span class="veg-dot" aria-hidden="true"></span>
+                    <span class="order-item-name">Filter Coffee</span>
+                    <span class="order-item-price">₹20</span>
+                  </label>
+                  <label class="order-qty-wrap" for="qty-filter-coffee">
+                    <span class="qty-label">Qty</span>
+                    <input type="number" id="qty-filter-coffee" name="qty[filter-coffee]" min="1" max="10" value="1" class="order-qty-input" aria-label="Filter Coffee quantity">
+                  </label>
+                </div>
+
+                <div class="order-item-row">
+                  <label class="order-item-check" for="item-ginger-tea">
+                    <input type="checkbox" id="item-ginger-tea" name="items[]" value="ginger-tea">
+                    <span class="veg-dot" aria-hidden="true"></span>
+                    <span class="order-item-name">Ginger Tea</span>
+                    <span class="order-item-price">₹18</span>
+                  </label>
+                  <label class="order-qty-wrap" for="qty-ginger-tea">
+                    <span class="qty-label">Qty</span>
+                    <input type="number" id="qty-ginger-tea" name="qty[ginger-tea]" min="1" max="10" value="1" class="order-qty-input" aria-label="Ginger Tea quantity">
+                  </label>
+                </div>
+
+                <div class="order-item-row">
+                  <label class="order-item-check" for="item-badam-milk">
+                    <input type="checkbox" id="item-badam-milk" name="items[]" value="badam-milk">
+                    <span class="veg-dot" aria-hidden="true"></span>
+                    <span class="order-item-name">Badam Milk</span>
+                    <span class="order-item-price">₹30</span>
+                  </label>
+                  <label class="order-qty-wrap" for="qty-badam-milk">
+                    <span class="qty-label">Qty</span>
+                    <input type="number" id="qty-badam-milk" name="qty[badam-milk]" min="1" max="10" value="1" class="order-qty-input" aria-label="Badam Milk quantity">
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <div class="order-category-group">
+              <p class="order-category-title">Specials</p>
+              <div class="order-items-list">
+                <div class="order-item-row">
+                  <label class="order-item-check" for="item-bisi-bele-bath">
+                    <input type="checkbox" id="item-bisi-bele-bath" name="items[]" value="bisi-bele-bath">
+                    <span class="veg-dot" aria-hidden="true"></span>
+                    <span class="order-item-name">Bisi Bele Bath</span>
+                    <span class="order-item-price">₹65</span>
+                  </label>
+                  <label class="order-qty-wrap" for="qty-bisi-bele-bath">
+                    <span class="qty-label">Qty</span>
+                    <input type="number" id="qty-bisi-bele-bath" name="qty[bisi-bele-bath]" min="1" max="10" value="1" class="order-qty-input" aria-label="Bisi Bele Bath quantity">
+                  </label>
+                </div>
+
+                <div class="order-item-row">
+                  <label class="order-item-check" for="item-south-indian-meals">
+                    <input type="checkbox" id="item-south-indian-meals" name="items[]" value="south-indian-meals">
+                    <span class="veg-dot" aria-hidden="true"></span>
+                    <span class="order-item-name">South Indian Meals</span>
+                    <span class="order-item-price">₹85</span>
+                  </label>
+                  <label class="order-qty-wrap" for="qty-south-indian-meals">
+                    <span class="qty-label">Qty</span>
+                    <input type="number" id="qty-south-indian-meals" name="qty[south-indian-meals]" min="1" max="10" value="1" class="order-qty-input" aria-label="South Indian Meals quantity">
+                  </label>
+                </div>
+
+                <div class="order-item-row">
+                  <label class="order-item-check" for="item-paneer-fried-rice">
+                    <input type="checkbox" id="item-paneer-fried-rice" name="items[]" value="paneer-fried-rice">
+                    <span class="veg-dot" aria-hidden="true"></span>
+                    <span class="order-item-name">Paneer Fried Rice</span>
+                    <span class="order-item-price">₹90</span>
+                  </label>
+                  <label class="order-qty-wrap" for="qty-paneer-fried-rice">
+                    <span class="qty-label">Qty</span>
+                    <input type="number" id="qty-paneer-fried-rice" name="qty[paneer-fried-rice]" min="1" max="10" value="1" class="order-qty-input" aria-label="Paneer Fried Rice quantity">
+                  </label>
+                </div>
+              </div>
+            </div>
+          </fieldset>
+          </details>
+
+          <fieldset class="order-items-fieldset">
+            <legend class="order-items-legend">3. Print / Xerox Add-On (Subject Handouts &amp; Walk-In)</legend>
+            <div class="order-items-list">
+              <div class="order-item-row">
+                <label class="order-item-check" for="xerox-besc104e">
+                  <input type="checkbox" id="xerox-besc104e" name="xerox[]" value="besc104e">
+                  <span class="on-file-badge">ON FILE</span>
+                  <span class="order-item-name">BESC104E Notes (24 pgs)</span>
+                  <span class="order-item-price">₹36</span>
+                </label>
+                <label class="order-qty-wrap" for="qty-xerox-besc104e">
+                  <span class="qty-label">Copies</span>
+                  <input type="number" id="qty-xerox-besc104e" name="qty[xerox-besc104e]" min="1" max="50" value="1" class="order-qty-input" aria-label="BESC104E Notes copies">
+                </label>
+              </div>
+
+              <div class="order-item-row">
+                <label class="order-item-check" for="xerox-math-sheet">
+                  <input type="checkbox" id="xerox-math-sheet" name="xerox[]" value="math-sheet">
+                  <span class="on-file-badge">ON FILE</span>
+                  <span class="order-item-name">Engineering Math Sheet (12 pgs)</span>
+                  <span class="order-item-price">₹18</span>
+                </label>
+                <label class="order-qty-wrap" for="qty-xerox-math-sheet">
+                  <span class="qty-label">Copies</span>
+                  <input type="number" id="qty-xerox-math-sheet" name="qty[xerox-math-sheet]" min="1" max="50" value="1" class="order-qty-input" aria-label="Engineering Math Sheet copies">
+                </label>
+              </div>
+
+              <div class="order-item-row">
+                <label class="order-item-check" for="xerox-lab-manual">
+                  <input type="checkbox" id="xerox-lab-manual" name="xerox[]" value="lab-manual">
+                  <span class="on-file-badge">ON FILE</span>
+                  <span class="order-item-name">Lab Record Manual (40 pgs)</span>
+                  <span class="order-item-price">₹80</span>
+                </label>
+                <label class="order-qty-wrap" for="qty-xerox-lab-manual">
+                  <span class="qty-label">Copies</span>
+                  <input type="number" id="qty-xerox-lab-manual" name="qty[xerox-lab-manual]" min="1" max="50" value="1" class="order-qty-input" aria-label="Lab Record Manual copies">
+                </label>
+              </div>
+
+              <div class="order-item-row">
+                <label class="order-item-check" for="xerox-prev-qp">
+                  <input type="checkbox" id="xerox-prev-qp" name="xerox[]" value="prev-qp">
+                  <span class="on-file-badge">ON FILE</span>
+                  <span class="order-item-name">Previous Year QP (16 pgs)</span>
+                  <span class="order-item-price">₹24</span>
+                </label>
+                <label class="order-qty-wrap" for="qty-xerox-prev-qp">
+                  <span class="qty-label">Copies</span>
+                  <input type="number" id="qty-xerox-prev-qp" name="qty[xerox-prev-qp]" min="1" max="50" value="1" class="order-qty-input" aria-label="Previous Year QP copies">
+                </label>
+              </div>
+
+              <div class="order-item-row">
+                <label class="order-item-check" for="xerox-custom-walkin">
+                  <input type="checkbox" id="xerox-custom-walkin" name="xerox[]" value="custom-walkin">
+                  <span class="walkin-badge">Walk-In</span>
+                  <span class="order-item-name">Custom Print / Spiral Binding</span>
+                  <span class="order-item-price">₹2/pg+</span>
+                </label>
+                <label class="order-qty-wrap" for="qty-xerox-custom-walkin">
+                  <span class="qty-label">Pages</span>
+                  <input type="number" id="qty-xerox-custom-walkin" name="qty[xerox-custom-walkin]" min="1" max="500" value="1" class="order-qty-input" aria-label="Custom Print or Spiral Binding pages">
+                </label>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="form-group">
+            <label for="pickup-slot">Pickup Break Slot</label>
+            <select id="pickup-slot" name="pickup-slot" required>
+              <option value="" disabled selected>Select your pickup window</option>
+              <option value="morning-breakfast">Morning Breakfast (8:00 AM – 10:30 AM)</option>
+              <option value="short-break">Short Break (11:00 AM – 11:15 AM)</option>
+              <option value="lunch-hours">Lunch Hours (12:45 PM – 2:15 PM)</option>
+              <option value="evening-snacks">Evening Snacks (3:30 PM – 5:30 PM)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="instructions">Special Instructions</label>
+            <textarea id="instructions" name="instructions" rows="3" placeholder="e.g. Less spicy, extra chutney, no onion"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Submit Pre-Order Request</button>
+          <p class="form-note">Static HTML5 preview form · Live ₹ total calculation is planned for the JavaScript/backend phase; orders are confirmed at Canteen Desk (Food) / Xerox Desk (Print &amp; Binding).</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="MS Pantry Home">
+        <span class="brand-mark" aria-hidden="true">MS</span>
+        <span class="brand-text">
+          <span class="brand-title">MS PANTRY</span>
+          <span class="brand-subtitle">M. S. Engineering College Campus Canteen</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#specials">Specials</a></li>
+          <li><a href="#xerox">Xerox</a></li>
+          <li><a href="#preorder">Order</a></li>
+          <li><a href="#timings">Timings</a></li>
+          <li>
+            <a href="#preorder" class="nav-cart-link">
+              Cart
+              <span class="cart-badge" aria-hidden="true"></span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <footer id="timings" class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand">
+          <span class="brand-mark" aria-hidden="true">MS</span>
+          <div>
+            <strong>MS PANTRY</strong>
+            <p class="footer-sub">M. S. Engineering College Campus Canteen</p>
+          </div>
+        </div>
+        <p class="footer-copy">
+          Serving hygienic, affordable, and freshly cooked South Indian meals, snacks, and beverages on campus.
+        </p>
       </div>
 
-      <div class="card">
-        <div class="food">🍚</div>
-        <h3>Idli Vada</h3>
-        <p>Soft idli and crispy vada served with hot sambar and chutney.</p>
-        <span class="price">₹60</span>
+      <div class="footer-col">
+        <h3 class="icon-heading">
+          <svg class="ui-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          Campus Address
+        </h3>
+        <address>
+          M. S. Engineering College<br>
+          Navarathna Agrahara, Sadahalli Post<br>
+          Bengaluru, Karnataka – 562110
+        </address>
       </div>
 
-      <div class="card">
-        <div class="food">🍛</div>
-        <h3>Paneer Butter Masala</h3>
-        <p>Soft paneer pieces in a rich and creamy tomato gravy.</p>
-        <span class="price">₹220</span>
-      </div>
-
-      <div class="card">
-        <div class="food">🍲</div>
-        <h3>Veg Biryani</h3>
-        <p>Fragrant rice cooked with vegetables and Indian spices.</p>
-        <span class="price">₹180</span>
-      </div>
-
-      <div class="card">
-        <div class="food">☕</div>
-        <h3>Masala Chai</h3>
-        <p>Hot tea made with milk, ginger and aromatic spices.</p>
-        <span class="price">₹30</span>
-      </div>
-
-      <div class="card">
-        <div class="food">🍮</div>
-        <h3>Gulab Jamun</h3>
-        <p>Sweet and soft gulab jamun, a perfect end to your meal.</p>
-        <span class="price">₹70</span>
-      </div>
-
-      <div class="card">
-        <div class="food">🫓</div>
-        <h3>Butter Naan</h3>
-        <p>Soft tandoor naan with butter, best with paneer butter masala.</p>
-        <span class="price">₹50</span>
-      </div>
-
-      <div class="card">
-        <div class="food">🥦</div>
-        <h3>Gobi Manchurian</h3>
-        <p>Crispy cauliflower tossed in spicy manchurian sauce.</p>
-        <span class="price">₹140</span>
-      </div>
-
-      <div class="card">
-        <div class="food">🍜</div>
-        <h3>Hakka Noodles</h3>
-        <p>Stir-fried noodles with fresh vegetables and soy sauce.</p>
-        <span class="price">₹160</span>
-      </div>
-
-      <div class="card">
-        <div class="food">🍞</div>
-        <h3>Rava Idli</h3>
-        <p>Soft rava idli served with coconut chutney and sambar.</p>
-        <span class="price">₹60</span>
-      </div>
-
-      <div class="card">
-        <div class="food">🧋</div>
-        <h3>Cold Coffee</h3>
-        <p>Chilled blended coffee with a creamy frothy top.</p>
-        <span class="price">₹90</span>
-      </div>
-
-      <div class="card">
-        <div class="food">🍓</div>
-        <h3>Fruit Salad</h3>
-        <p>Fresh seasonal fruits with a scoop of ice cream.</p>
-        <span class="price">₹80</span>
+      <div class="footer-col">
+        <h3 class="icon-heading">
+          <svg class="ui-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+          Operating Hours
+        </h3>
+        <ul class="timings-list">
+          <li><span>Monday – Friday</span><span>8:00 AM – 5:30 PM</span></li>
+          <li><span>Saturday</span><span>8:00 AM – 2:30 PM</span></li>
+          <li><span>Sunday &amp; Holidays</span><span>Closed</span></li>
+        </ul>
       </div>
     </div>
-  </section>
 
-
-
-  <!-- Pantry Shelves -->
-  <section id="shelves">
-    <h2>Pantry Shelves</h2>
-    <p class="subtitle">Everything you need, in one place</p>
-    <div class="cards">
-      <div class="card">
-        <div class="food">🍪</div>
-        <h3>Snacks Shelf</h3>
-        <p>Biscuits, chips, mixture, roasted peanuts and energy bars.</p>
-        <span class="price">From ₹10</span>
-      </div>
-      <div class="card">
-        <div class="food">🥐</div>
-        <h3>Bakery Shelf</h3>
-        <p>Fresh buns, bread, puffs, cakes and cookies every morning.</p>
-        <span class="price">From ₹20</span>
-      </div>
-      <div class="card">
-        <div class="food">🧃</div>
-        <h3>Beverages Shelf</h3>
-        <p>Juice, cold drinks, milkshakes, tea and filter coffee.</p>
-        <span class="price">From ₹20</span>
-      </div>
-      <div class="card">
-        <div class="food">🛒</div>
-        <h3>Daily Essentials</h3>
-        <p>Milk, curd, eggs, bread and other daily home needs.</p>
-        <span class="price">From ₹15</span>
-      </div>
+    <div class="container footer-bottom">
+      <p>MS PANTRY · Pure HTML5 &amp; CSS3 Campus Canteen Project for M. S. Engineering College, Bengaluru.</p>
     </div>
-  </section>
-
-  <!-- Price List Table -->
-  <section id="prices">
-    <h2>Pantry Price List</h2>
-    <p class="subtitle">Daily items at honest prices</p>
-    <div class="table-wrap">
-    <table>
-      <tr>
-        <th>Item</th>
-        <th>Quantity</th>
-        <th>Price</th>
-      </tr>
-      <tr><td>Milk</td><td>500 ml</td><td>₹27</td></tr>
-      <tr><td>Curd</td><td>400 g</td><td>₹35</td></tr>
-      <tr><td>Bread</td><td>400 g</td><td>₹30</td></tr>
-      <tr><td>Eggs</td><td>6 pieces</td><td>₹42</td></tr>
-      <tr><td>Biscuits</td><td>1 pack</td><td>₹10</td></tr>
-      <tr><td>Filter Coffee</td><td>1 cup</td><td>₹30</td></tr>
-      <tr><td>Veg Puff</td><td>1 piece</td><td>₹25</td></tr>
-      <tr><td>Banana</td><td>1 dozen</td><td>₹60</td></tr>
-    </table>
-    </div>
-  </section>
-
-  <!-- Under 100 Student Section -->
-  <section id="budget">
-    <h2>Under ₹100 for Students</h2>
-    <p class="subtitle">Full stomach, small budget</p>
-    <div class="cards">
-      <div class="card">
-        <div class="food">🍽️</div>
-        <h3>Breakfast Combo</h3>
-        <p>Idli Vada + Filter Coffee</p>
-        <span class="price">₹89</span>
-      </div>
-      <div class="card">
-        <div class="food">🥪</div>
-        <h3>Snack Combo</h3>
-        <p>Veg Sandwich + Masala Chai</p>
-        <span class="price">₹79</span>
-      </div>
-      <div class="card">
-        <div class="food">🍜</div>
-        <h3>Evening Combo</h3>
-        <p>Maggi + Cold Drink</p>
-        <span class="price">₹99</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- Snack Combos -->
-  <section id="combos">
-    <h2>Snack Combos</h2>
-    <p class="subtitle">Best pairs, best prices</p>
-    <div class="cards">
-      <div class="card">
-        <div class="food">☕</div>
-        <h3>Chai + Bun</h3>
-        <p>Hot masala chai with soft butter bun.</p>
-        <span class="price">₹50</span>
-      </div>
-      <div class="card">
-        <div class="food">🧋</div>
-        <h3>Coffee + Sandwich</h3>
-        <p>Cold coffee with grilled veg sandwich.</p>
-        <span class="price">₹149</span>
-      </div>
-      <div class="card">
-        <div class="food">🥟</div>
-        <h3>Puff + Juice</h3>
-        <p>Crispy veg puff with fresh fruit juice.</p>
-        <span class="price">₹69</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- Loyalty Card -->
-  <section id="loyalty">
-    <h2>MS Pantry Loyalty Card</h2>
-    <p class="subtitle">Buy 5 coffees, get 1 free</p>
-    <div class="loyalty">
-      <h3>☕ Coffee Lover Card</h3>
-      <div class="stamps">
-        <span class="stamp done">☕</span>
-        <span class="stamp done">☕</span>
-        <span class="stamp done">☕</span>
-        <span class="stamp">4</span>
-        <span class="stamp">5</span>
-        <span class="stamp">🎁</span>
-      </div>
-      <p>Collect 5 stamps and your 6th coffee is FREE!</p>
-    </div>
-  </section>
-
-  <!-- Pre-order Form (demo form, no backend) -->
-  <section id="preorder">
-    <h2>Pre-order Snacks</h2>
-    <p class="subtitle">Order now, pick up later</p>
-    <form class="form-box" action="#order-success" method="get">
-      <label for="pname">Your Name</label>
-      <input type="text" id="pname" name="pname" autocomplete="name" placeholder="Enter your name" required>
-
-      <label>Select Item Manually</label>
-      <div class="choices">
-        <label class="choice"><input type="radio" name="item" value="Masala Dosa - Rs.80" required>Masala Dosa ₹80</label>
-        <label class="choice"><input type="radio" name="item" value="Idli Vada - Rs.60">Idli Vada ₹60</label>
-        <label class="choice"><input type="radio" name="item" value="Veg Sandwich - Rs.70">Veg Sandwich ₹70</label>
-        <label class="choice"><input type="radio" name="item" value="Veg Puff - Rs.25">Veg Puff ₹25</label>
-        <label class="choice"><input type="radio" name="item" value="Filter Coffee - Rs.30">Filter Coffee ₹30</label>
-        <label class="choice"><input type="radio" name="item" value="Today Special Combo - Rs.89">Today's Special ₹89</label>
-        <label class="choice"><input type="radio" name="item" value="Xerox - Rs.2 per page">Xerox ₹2/page</label>
-      </div>
-
-      <label>Delivery Type</label>
-      <div class="choices">
-        <label class="choice"><input type="radio" name="delivery" value="Direct delivery to classroom" required>🏫 Classroom Delivery</label>
-        <label class="choice"><input type="radio" name="delivery" value="Pickup from pantry">🛍️ Pickup</label>
-      </div>
-
-      <label for="classroom">Classroom</label>
-      <input type="text" id="classroom" name="classroom" placeholder="Example: CSE Block, Room 204">
-
-      <label for="qty">Quantity</label>
-      <input type="number" id="qty" name="qty" min="1" placeholder="Example: 2" required>
-
-      <label for="time">Pickup Time</label>
-      <input type="time" id="time" name="time" required>
-
-      <button type="submit">Pre-order Now</button>
-      <p style="text-align:center; margin-top:10px; color:#777;">Tap the button to place your order.</p>
-    </form>
-    <div class="success" id="order-success">
-      <h3>✓ Order placed successfully!</h3>
-      <p>Thank you! Your order will be delivered to your classroom.</p>
-    </div>
-  </section>
-
-
-  <!-- Our Services -->
-  <section id="services">
-    <h2>Our Services</h2>
-    <p class="subtitle">College pantry services, made for students</p>
-    <div class="cards">
-      <div class="card">
-        <div class="food">🖨️</div>
-        <h3>Xerox Available</h3>
-        <p>Black &amp; white and colour xerox, printout and lamination for notes and assignments.</p>
-        <span class="price">From ₹2/page</span>
-      </div>
-
-      <div class="card">
-        <div class="food">📱</div>
-        <h3>Online Order Available</h3>
-        <p>Order snacks and food online using the pre-order form. Pay by UPI or cash.</p>
-        <span class="price">Order Anytime</span>
-      </div>
-
-      <div class="card">
-        <div class="food">🏫</div>
-        <h3>Direct Delivery to Classroom</h3>
-        <p>We deliver your order directly to your classroom during break time. No waiting in queue!</p>
-        <span class="price">Free Delivery</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- Special Offers -->
-  <section id="offers">
-    <h2>Special Offers</h2>
-    <p class="subtitle">Save more on your favourite food</p>
-    <div class="cards">
-      <div class="card">
-        <div class="food">🎓</div>
-        <h3>Student Offer</h3>
-        <p>Show your college ID card and get 10% off on your bill.</p>
-        <span class="price">10% OFF</span>
-      </div>
-
-      <div class="card">
-        <div class="food">👨‍👩‍👧‍👦</div>
-        <h3>Family Combo</h3>
-        <p>4 dosas, 2 veg biryani and 4 masala chai for the full family.</p>
-        <span class="price">₹499</span>
-      </div>
-
-      <div class="card">
-        <div class="food">🍱</div>
-        <h3>Weekend Thali</h3>
-        <p>Full meals thali with rice, sambar, curry, sweet and papad.</p>
-        <span class="price">₹149</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- Customer Reviews -->
-  <section id="reviews">
-    <h2>Customer Reviews</h2>
-    <p class="subtitle">What our customers say</p>
-    <div class="cards">
-      <div class="card">
-        <p class="stars">★★★★★</p>
-        <p>"Masala dosa is crispy and tasty. Best breakfast near our college."</p>
-        <h3>- Priya</h3>
-      </div>
-
-      <div class="card">
-        <p class="stars">★★★★★</p>
-        <p>"Paneer butter masala and butter naan combo is superb."</p>
-        <h3>- Rahul</h3>
-      </div>
-
-      <div class="card">
-        <p class="stars">★★★★☆</p>
-        <p>"Clean place, quick service and prices are student friendly."</p>
-        <h3>- Sneha</h3>
-      </div>
-    </div>
-  </section>
-
-  <!-- Book a Table (demo form, no backend) -->
-  <section id="book">
-    <h2>Book a Table</h2>
-    <p class="subtitle">Reserve your table in advance</p>
-    <form class="form-box" action="#book-success" method="get">
-      <label for="name">Your Name</label>
-      <input type="text" id="name" name="name" autocomplete="name" placeholder="Enter your name" required>
-
-      <label for="phone">Phone Number</label>
-      <input type="tel" inputmode="tel" autocomplete="tel" id="phone" name="phone" placeholder="Enter phone number" required>
-
-      <label for="date">Date</label>
-      <input type="date" id="date" name="date" required>
-
-      <label for="guests">Number of Guests</label>
-      <select id="guests" name="guests" required>
-        <option value="" selected>Select guests</option>
-        <option>1 Person</option>
-        <option>2 People</option>
-        <option>4 People</option>
-        <option>6 People</option>
-        <option>More than 6</option>
-      </select>
-
-      <button type="submit">Book Now</button>
-      <p style="text-align:center; margin-top:10px; color:#777;">Tap the button to book your table.</p>
-    </form>
-    <div class="success" id="book-success">
-      <h3>✓ Table booked successfully!</h3>
-      <p>Thank you! We will keep your table ready.</p>
-    </div>
-  </section>
-
-
-  <!-- Gallery -->
-  <section id="gallery">
-    <h2>Pantry Specialities</h2>
-    <p class="subtitle">Snacks, coffee and fresh food</p>
-    <div class="cards">
-      <div class="tile t1"><span class="food">🥞</span>Breakfast</div>
-      <div class="tile t2"><span class="food">🍲</span>Biryani</div>
-      <div class="tile t3"><span class="food">🍜</span>Chinese</div>
-      <div class="tile t4"><span class="food">🥦</span>Snacks</div>
-      <div class="tile t5"><span class="food">☕</span>Coffee &amp; Chai</div>
-      <div class="tile t6"><span class="food">🍮</span>Desserts</div>
-    </div>
-  </section>
-
-  <!-- Why Choose Us -->
-  <section id="why">
-    <h2>Why Choose Us</h2>
-    <p class="subtitle">Made fresh, served with care</p>
-    <div class="cards">
-      <div class="card">
-        <div class="food">🌿</div>
-        <h3>Fresh Ingredients</h3>
-        <p>Vegetables and spices are selected fresh every morning.</p>
-      </div>
-      <div class="card">
-        <div class="food">🧼</div>
-        <h3>Hygienic Kitchen</h3>
-        <p>Clean kitchen, RO water and food prepared with gloves.</p>
-      </div>
-      <div class="card">
-        <div class="food">💰</div>
-        <h3>Student Friendly Prices</h3>
-        <p>Tasty food at prices every student can afford.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- About -->
-  <section id="about">
-    <h2>About Us</h2>
-    <p class="subtitle">Good food, good mood</p>
-    <div class="box">
-      <p>
-        MS Pantry is the college pantry of MS Engineering College, made for students and staff.
-        Our aim is to serve fresh, hygienic and tasty food and snacks
-        at prices every student can afford, right inside the MS Engineering College campus. We use quality
-        ingredients and prepare every dish with care.
-      </p>
-
-      <div class="stats">
-        <div class="stat"><h3>12+</h3><p>Dishes</p></div>
-        <div class="stat"><h3>7 Days</h3><p>Open</p></div>
-        <div class="stat"><h3>3</h3><p>Special Offers</p></div>
-        <div class="stat"><h3>100%</h3><p>Fresh Food</p></div>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- FAQ -->
-  <section id="faq">
-    <h2>Frequently Asked Questions</h2>
-    <p class="subtitle">Tap a question to see the answer</p>
-
-    <details>
-      <summary>What are your opening hours?</summary>
-      <p>We are open every day from 8:00 AM to 10:00 PM.</p>
-    </details>
-
-    <details>
-      <summary>Do you give student discount?</summary>
-      <p>Yes. Show your college ID card and get 10% off on your bill.</p>
-    </details>
-
-    <details>
-      <summary>How can I book a table?</summary>
-      <p>Use the Book a Table form above, or visit us directly. Booking is free.</p>
-    </details>
-
-    <details>
-      <summary>Do you have pure veg options?</summary>
-      <p>Yes, most of our menu is vegetarian, including dosa, idli, paneer and veg biryani.</p>
-    </details>
-
-    <details>
-      <summary>Where are you located?</summary>
-      <p>We are located inside the MS Engineering College campus in Bengaluru, near the classrooms.</p>
-    </details>
-
-    <details>
-      <summary>Is xerox available at MS Pantry?</summary>
-      <p>Yes, xerox, printout and lamination are available from ₹2 per page.</p>
-    </details>
-
-    <details>
-      <summary>Can I order online?</summary>
-      <p>Yes, use the Pre-order Snacks form on this website and pay by UPI or cash.</p>
-    </details>
-
-    <details>
-      <summary>Do you deliver to classrooms?</summary>
-      <p>Yes, we deliver directly to your classroom during break time, free of charge.</p>
-    </details>
-
-  </section>
-
-  <!-- Contact -->
-  <section id="contact">
-    <h2>Visit Us</h2>
-    <p class="subtitle">We are happy to serve you</p>
-    <div class="box">
-      <p><strong>Location:</strong> MS Engineering College Campus, Bengaluru</p>
-      <p><strong>Open:</strong> Every day, 8:00 AM to 10:00 PM</p>
-      <p><strong>Email:</strong> mspantry@example.com</p>
-      <p><strong>Delivery:</strong> Online order + direct delivery to classroom</p>
-      <p><strong>Xerox:</strong> Available from ₹2/page</p>
-      <p><strong>Payment:</strong> Cash and UPI accepted</p>
-    </div>
-  </section>
-
-  <footer>
-    <p>© 2026 MS Pantry | Made by Manjunath GR using HTML and CSS</p>
   </footer>
-
-  <a class="back-top" href="#home" aria-label="Back to top">↑ Top</a>
 </body>
 </html>
