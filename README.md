@@ -1,32 +1,41 @@
 # MS Pantry Website
 
-A simple restaurant website built using only **HTML and CSS**.
-This is a college assignment project by **Manjunath GR**,
-B.E. Computer Science and Engineering student at
+A college pantry website for **MS Engineering College**, built using
+only **HTML and CSS**. This is a college assignment project by
+**Manjunath GR**, B.E. Computer Science and Engineering student at
 M.S. Engineering College, Bengaluru.
+
+## Files
+
+- `index.html` - page structure and content
+- `style.css` - all styling (external CSS)
 
 ## Sections
 
-- Home
-- Menu (6 dishes with prices)
-- About
-- Contact
+- Home with Today's Special banner
+- Menu (12 dishes with prices)
+- Pantry Shelves and Price List table
+- Under Rs.100 student combos and Snack Combos
+- Services: Xerox, Online Order, Direct Delivery to Classroom
+- Special Offers, Gallery, Reviews, Loyalty Card
+- Pre-order form and Book a Table form (manual selection)
+- About, FAQ and Contact
 
 ## Features
 
 - Navigation bar with section links
-- Menu cards arranged using Flexbox
+- Cards arranged using Flexbox
 - Hover effects on links, buttons and cards
-- Mobile responsive design using a media query
+- Mobile responsive design using media queries
 - No JavaScript and no backend
 
 ## How to Run
 
-Open `index.html` in any web browser.
+Keep `index.html` and `style.css` in the same folder.
+Open `index.html` in any web browser, or run a local server:
 
-## Android App (APK)
+```powershell
+py -m http.server 8000
+```
 
-The `android-app` folder contains a simple Android app that shows
-this website inside a WebView, built the same way as MJ Assistant.
-GitHub Actions builds the APK on every push, or build locally with
-`android-app/tools/manual-build.sh`.
+Then open `http://localhost:8000`.
