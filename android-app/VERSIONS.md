@@ -23,3 +23,14 @@
 - Renamed MS Resto to MS Pantry, cafe and snack corner theme.
 - Same package and signing key, installs as an update over v1.2.
 - Phone test: pending Manju's install test.
+
+## v1.4 (versionCode 5) - 23 Dec 2026
+- MS Pantry college pantry, manual order selection, separate style.css.
+- Manju asked for APK again on phone (no laptop/PC).
+- Same package and signing key, installs as an update over v1.3.
+- Phone test: pending Manju's install test.
+
+## v1.5 (versionCode 6) - 23 Dec 2026
+- Fixed top menu overlapping phone time/battery bar (extra nav top padding).
+- Same package and signing key, installs as an update over v1.4.
+- Phone test: Manju screenshot showed overlap in v1.4; v1.5 check pending.
