@@ -3,7 +3,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: system-ui, Roboto, Arial, sans-serif;
 }
 
 html {
@@ -389,13 +389,18 @@ footer {
   }
 
   nav {
-    padding: 10px 6px;
+    /* Keep space for phone time/battery bar on mobile too */
+    padding: 44px 8px 12px;
+    line-height: 2.1;
   }
 
   nav a {
     display: inline-block;
-    margin: 5px 7px;
+    margin: 3px 4px;
+    padding: 5px 11px;
     font-size: 14px;
+    background-color: rgba(255, 255, 255, 0.14);
+    border-radius: 20px;
   }
 
   .hero {
@@ -512,4 +517,10 @@ summary:focus-visible {
   .card, .tile, .button, .back-top {
     transition: none;
   }
+}
+
+/* About text readability */
+.box p {
+  line-height: 1.7;
+  font-size: 17px;
 }

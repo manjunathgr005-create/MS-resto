@@ -31,8 +31,8 @@ sed 's|<manifest |<manifest package="com.manjunathgr.msresto" |' \
   --java "$WORK/gen" \
   --min-sdk-version 26 \
   --target-sdk-version 35 \
-  --version-code 7 \
-  --version-name 1.6 \
+  --version-code 8 \
+  --version-name 1.7 \
   -o "$WORK/unsigned.apk" \
   "$WORK/compiled-res.zip"
 

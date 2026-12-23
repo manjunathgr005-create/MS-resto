@@ -40,3 +40,8 @@
   form autocomplete, reduced-motion support. Nav overlap fix included.
 - Manju asked to push and give APK.
 - Same package and signing key, installs as an update over v1.5.
+
+## v1.7 (versionCode 8) - 23 Dec 2026
+- UI adjust: mobile nav keeps status-bar space (media query was
+  overriding it), pill menu links, system font, about text spacing.
+- Same package and signing key, installs as an update over v1.6.
