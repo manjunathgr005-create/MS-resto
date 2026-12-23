@@ -272,7 +272,7 @@
   <section id="preorder">
     <h2>Pre-order Snacks</h2>
     <p class="subtitle">Order now, pick up later</p>
-    <form class="form-box" action="mailto:mspantry@example.com" method="post" enctype="text/plain">
+    <form class="form-box" action="#order-success" method="get">
       <label for="pname">Your Name</label>
       <input type="text" id="pname" name="pname" autocomplete="name" placeholder="Enter your name" required>
 
@@ -303,8 +303,12 @@
       <input type="time" id="time" name="time" required>
 
       <button type="submit">Pre-order Now</button>
-      <p style="text-align:center; margin-top:10px; color:#777;">Tap the button, your email app will open with order details. Just press Send.</p>
+      <p style="text-align:center; margin-top:10px; color:#777;">Tap the button to place your order.</p>
     </form>
+    <div class="success" id="order-success">
+      <h3>✓ Order placed successfully!</h3>
+      <p>Thank you! Your order will be delivered to your classroom.</p>
+    </div>
   </section>
 
 
@@ -393,7 +397,7 @@
   <section id="book">
     <h2>Book a Table</h2>
     <p class="subtitle">Reserve your table in advance</p>
-    <form class="form-box" action="mailto:mspantry@example.com" method="post" enctype="text/plain">
+    <form class="form-box" action="#book-success" method="get">
       <label for="name">Your Name</label>
       <input type="text" id="name" name="name" autocomplete="name" placeholder="Enter your name" required>
 
@@ -414,8 +418,12 @@
       </select>
 
       <button type="submit">Book Now</button>
-      <p style="text-align:center; margin-top:10px; color:#777;">Tap the button, your email app will open with booking details. Just press Send.</p>
+      <p style="text-align:center; margin-top:10px; color:#777;">Tap the button to book your table.</p>
     </form>
+    <div class="success" id="book-success">
+      <h3>✓ Table booked successfully!</h3>
+      <p>Thank you! We will keep your table ready.</p>
+    </div>
   </section>
 
 

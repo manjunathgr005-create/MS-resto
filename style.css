@@ -524,3 +524,20 @@ summary:focus-visible {
   line-height: 1.7;
   font-size: 17px;
 }
+
+/* Success message shown after form submit using :target */
+.success {
+  display: none;
+  background-color: #dcfce7;
+  color: #166534;
+  border: 2px solid #22c55e;
+  border-radius: 14px;
+  max-width: 560px;
+  margin: 22px auto 0;
+  padding: 22px;
+  text-align: center;
+}
+
+.success:target {
+  display: block;
+}

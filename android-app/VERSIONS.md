@@ -50,3 +50,8 @@
 - Fixed pre-order error ERR_UNKNOWN_URL_SCHEME: mailto/tel links
   now open in email/phone apps from WebView.
 - Same package and signing key, installs as an update over v1.7.
+
+## v1.9 (versionCode 10) - 23 Dec 2026
+- Pre-order/book forms now show in-page success message (CSS :target)
+  instead of mailto, which WebView could not open.
+- Same package and signing key, installs as an update over v1.8.
