@@ -5,6 +5,8 @@ only **HTML and CSS**. This is a college assignment project by
 **Manjunath GR**, B.E. Computer Science and Engineering student at
 M.S. Engineering College, Bengaluru.
 
+Live site: https://manjunathgr005-create.github.io/MS-resto/
+
 ## Files
 
 - `index.html` - page structure and content
