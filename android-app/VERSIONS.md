@@ -34,3 +34,9 @@
 - Fixed top menu overlapping phone time/battery bar (extra nav top padding).
 - Same package and signing key, installs as an update over v1.4.
 - Phone test: Manju screenshot showed overlap in v1.4; v1.5 check pending.
+
+## v1.6 (versionCode 7) - 23 Dec 2026
+- Optimized: SEO meta, semantic main, back-to-top, focus styles,
+  form autocomplete, reduced-motion support. Nav overlap fix included.
+- Manju asked to push and give APK.
+- Same package and signing key, installs as an update over v1.5.
