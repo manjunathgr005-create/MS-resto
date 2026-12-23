@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MS Pantry</title>
+  <title>MS Pantry | MS Engineering College College Pantry</title>
+  <meta name="description" content="MS Pantry is the college pantry of MS Engineering College. Fresh breakfast, snacks, coffee, xerox, online order and direct delivery to classroom.">
+  <meta name="theme-color" content="#7c2d12">
 
   <!-- External CSS file -->
   <link rel="stylesheet" href="style.css">
@@ -25,6 +27,8 @@
     <a href="#faq">FAQ</a>
     <a href="#contact">Contact</a>
   </nav>
+
+  <main>
 
   <!-- Home -->
   <div class="home" id="home">
@@ -270,7 +274,7 @@
     <p class="subtitle">Order now, pick up later</p>
     <form class="form-box" action="mailto:mspantry@example.com" method="post" enctype="text/plain">
       <label for="pname">Your Name</label>
-      <input type="text" id="pname" name="pname" placeholder="Enter your name" required>
+      <input type="text" id="pname" name="pname" autocomplete="name" placeholder="Enter your name" required>
 
       <label>Select Item Manually</label>
       <div class="choices">
@@ -391,10 +395,10 @@
     <p class="subtitle">Reserve your table in advance</p>
     <form class="form-box" action="mailto:mspantry@example.com" method="post" enctype="text/plain">
       <label for="name">Your Name</label>
-      <input type="text" id="name" name="name" placeholder="Enter your name" required>
+      <input type="text" id="name" name="name" autocomplete="name" placeholder="Enter your name" required>
 
       <label for="phone">Phone Number</label>
-      <input type="tel" id="phone" name="phone" placeholder="Enter phone number" required>
+      <input type="tel" inputmode="tel" autocomplete="tel" id="phone" name="phone" placeholder="Enter phone number" required>
 
       <label for="date">Date</label>
       <input type="date" id="date" name="date" required>
@@ -539,5 +543,6 @@
     <p>© 2026 MS Pantry | Made by Manjunath GR using HTML and CSS</p>
   </footer>
 
+  <a class="back-top" href="#home" aria-label="Back to top">↑ Top</a>
 </body>
 </html>

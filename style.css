@@ -469,3 +469,47 @@ footer {
     padding: 11px 20px;
   }
 }
+
+/* Back to top button */
+.back-top {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  background-color: #ea580c;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 11px 16px;
+  border-radius: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.back-top:hover {
+  background-color: #7c2d12;
+}
+
+/* Keyboard focus is clearly visible */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 2px;
+}
+
+/* Smooth but light animations */
+.card, .tile, .button, .back-top {
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+/* Respect users who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .card, .tile, .button, .back-top {
+    transition: none;
+  }
+}
