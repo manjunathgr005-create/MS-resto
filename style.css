@@ -541,3 +541,111 @@ summary:focus-visible {
 .success:target {
   display: block;
 }
+
+/* ============================================
+   Figma-style redesign layer
+   Modern design: soft shadows, rounded cards,
+   gradient hero, pill buttons, clean spacing
+   ============================================ */
+:root {
+  --brand: #ea580c;
+  --brand-dark: #7c2d12;
+  --ink: #1f2937;
+  --muted: #6b7280;
+  --bg: #fff7ed;
+  --card: #ffffff;
+  --radius: 20px;
+  --shadow: 0 10px 30px rgba(124, 45, 18, 0.10);
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+}
+
+nav {
+  background: linear-gradient(90deg, var(--brand-dark), #9a3412);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+}
+
+nav a {
+  border-radius: 999px;
+  padding: 7px 14px;
+}
+
+nav a:hover {
+  background-color: rgba(255, 255, 255, 0.18);
+  text-decoration: none;
+}
+
+.hero {
+  background: linear-gradient(135deg, #7c2d12 0%, #ea580c 55%, #f59e0b 100%);
+  border-radius: 0 0 36px 36px;
+  box-shadow: var(--shadow);
+}
+
+.hero h1 {
+  letter-spacing: -0.5px;
+}
+
+section {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+section h2 {
+  color: var(--brand-dark);
+  letter-spacing: -0.3px;
+}
+
+.card, .tile, .box, .form-box, .offer-box, .review-box, .stat-box {
+  background-color: var(--card);
+  border: 1px solid #ffedd5;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.card:hover, .tile:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 38px rgba(124, 45, 18, 0.16);
+}
+
+.button, button {
+  border-radius: 999px;
+  box-shadow: 0 8px 18px rgba(234, 88, 12, 0.30);
+  font-weight: 700;
+}
+
+.button:hover, button:hover {
+  transform: translateY(-2px);
+}
+
+table {
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+input, select, textarea {
+  border: 1.5px solid #fed7aa;
+  border-radius: 12px;
+  background-color: #fffbf5;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--brand);
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(234, 88, 12, 0.15);
+}
+
+details {
+  background-color: var(--card);
+  border: 1px solid #ffedd5;
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+
+footer {
+  background: linear-gradient(90deg, var(--brand-dark), #9a3412);
+  border-radius: 36px 36px 0 0;
+}
