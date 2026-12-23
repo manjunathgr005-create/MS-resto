@@ -45,3 +45,8 @@
 - UI adjust: mobile nav keeps status-bar space (media query was
   overriding it), pill menu links, system font, about text spacing.
 - Same package and signing key, installs as an update over v1.6.
+
+## v1.8 (versionCode 9) - 23 Dec 2026
+- Fixed pre-order error ERR_UNKNOWN_URL_SCHEME: mailto/tel links
+  now open in email/phone apps from WebView.
+- Same package and signing key, installs as an update over v1.7.
