@@ -1,0 +1,3 @@
+*.java linguist-vendored=true
+*.sh linguist-vendored=true
+android-app/** linguist-vendored=true
